@@ -1,0 +1,6 @@
+[submodule "hyperframes"]
+	path = hyperframes
+	url = https://github.com/heygen-com/hyperframes.git
+[submodule "rea-video"]
+	path = rea-video
+	url = https://github.com/JuneYaooo/rea-video.git
