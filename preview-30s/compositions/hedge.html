@@ -1,0 +1,106 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #120d18; overflow: hidden; }
+    #hedge-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  </style>
+  <div id="root" data-composition-id="hedge" data-width="1280" data-height="720">
+    <svg id="hedge-svg" viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg">
+      
+<defs>
+  <filter id="hedge-rim" x="-30%" y="-30%" width="160%" height="160%">
+    <feDropShadow dx="0" dy="0" stdDeviation="3" flood-color="#ffd9a8" flood-opacity="0.55"/>
+  </filter>
+  <filter id="hedge-glow" x="-100%" y="-100%" width="300%" height="300%">
+    <feGaussianBlur stdDeviation="10"/>
+  </filter>
+  <radialGradient id="hedge-lamp" cx="50%" cy="0%" r="100%">
+    <stop offset="0" stop-color="#ffcf8a" stop-opacity="0.55"/>
+    <stop offset="1" stop-color="#ffcf8a" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="hedge-vig" cx="50%" cy="50%" r="75%">
+    <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+    <stop offset="1" stop-color="#000" stop-opacity="0.75"/>
+  </radialGradient>
+</defs>
+      <g id="hedge-cam" transform="translate(0 0) scale(1)">
+
+    <defs><linearGradient id="hedge-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a1230"/><stop offset="0.6" stop-color="#5a2f52"/><stop offset="1" stop-color="#c46a4a"/>
+    </linearGradient></defs>
+    <rect width="1280" height="720" fill="url(#hedge-sky)"/>
+    <circle cx="1100" cy="110" r="38" fill="#f6e6c8" opacity="0.9"/>
+    <circle cx="90" cy="60" r="1.6" fill="#fff" opacity="0.7"/><circle cx="300" cy="40" r="1.6" fill="#fff" opacity="0.7"/><circle cx="520" cy="90" r="1.6" fill="#fff" opacity="0.7"/><circle cx="700" cy="30" r="1.6" fill="#fff" opacity="0.7"/><circle cx="880" cy="70" r="1.6" fill="#fff" opacity="0.7"/><circle cx="1230" cy="50" r="1.6" fill="#fff" opacity="0.7"/><circle cx="400" cy="150" r="1.6" fill="#fff" opacity="0.7"/><circle cx="980" cy="160" r="1.6" fill="#fff" opacity="0.7"/><circle cx="160" cy="170" r="1.6" fill="#fff" opacity="0.7"/>
+    <rect x="0" y="270" width="70" height="160" fill="#2a1f3a"/><rect x="80" y="210" width="50" height="220" fill="#2a1f3a"/><rect x="150" y="300" width="90" height="130" fill="#2a1f3a"/><rect x="420" y="180" width="60" height="250" fill="#2a1f3a"/><rect x="500" y="250" width="80" height="180" fill="#2a1f3a"/><rect x="600" y="220" width="50" height="210" fill="#2a1f3a"/><rect x="820" y="260" width="70" height="170" fill="#2a1f3a"/><rect x="1000" y="190" width="60" height="240" fill="#2a1f3a"/><rect x="1190" y="280" width="90" height="150" fill="#2a1f3a"/>
+    <rect x="40" y="360" width="160" height="200" fill="#1b1424"/><polygon points="30,360 120.0,300 210,360" fill="#160f1e"/><rect x="65" y="400" width="26" height="32" fill="#f7c66b" opacity="0.25"/><rect x="155" y="400" width="26" height="32" fill="#f7c66b" opacity="0.85"/><rect x="230" y="390" width="140" height="170" fill="#1b1424"/><polygon points="220,390 300.0,330 380,390" fill="#160f1e"/><rect x="255" y="430" width="26" height="32" fill="#f7c66b" opacity="0.85"/><rect x="325" y="430" width="26" height="32" fill="#f7c66b" opacity="0.25"/><rect x="690" y="340" width="180" height="220" fill="#1b1424"/><polygon points="680,340 780.0,280 880,340" fill="#160f1e"/><rect x="715" y="380" width="26" height="32" fill="#f7c66b" opacity="0.25"/><rect x="825" y="380" width="26" height="32" fill="#f7c66b" opacity="0.85"/><rect x="900" y="370" width="150" height="190" fill="#1b1424"/><polygon points="890,370 975.0,310 1060,370" fill="#160f1e"/><rect x="925" y="410" width="26" height="32" fill="#f7c66b" opacity="0.85"/><rect x="1005" y="410" width="26" height="32" fill="#f7c66b" opacity="0.25"/><rect x="1080" y="350" width="200" height="210" fill="#1b1424"/><polygon points="1070,350 1180.0,290 1290,350" fill="#160f1e"/><rect x="1105" y="390" width="26" height="32" fill="#f7c66b" opacity="0.25"/><rect x="1235" y="390" width="26" height="32" fill="#f7c66b" opacity="0.85"/>
+    <rect y="560" width="1280" height="160" fill="#120d18"/>
+    <rect y="600" width="1280" height="14" fill="#2a2233"/>
+
+    <rect x="380" y="600" width="560" height="30" fill="#1a1420"/>
+    <g transform="translate(1000,560)"><rect x="-4" y="0" width="8" height="70" fill="#3a2a2a"/>
+      <rect x="-40" y="-40" width="80" height="44" rx="10" fill="#36506e"/>
+      <text x="0" y="-12" font-family="Oswald" font-size="17" fill="#e7eef7" text-anchor="middle" letter-spacing="2">OKAFOR</text></g>
+    <g id="hd-legs" opacity="0">
+      <line x1="640" y1="440" x2="610" y2="360" stroke="#0b0b12" stroke-width="10" stroke-linecap="round"/>
+      <line x1="670" y1="440" x2="690" y2="365" stroke="#0b0b12" stroke-width="10" stroke-linecap="round"/>
+      <ellipse cx="608" cy="356" rx="14" ry="8" fill="#0b0b12"/><ellipse cx="692" cy="361" rx="14" ry="8" fill="#0b0b12"/>
+    </g>
+    <g id="hd-bush"><circle cx="470" cy="520" r="70" fill="#1f4a2c"/><circle cx="560" cy="480" r="80" fill="#245a33"/><circle cx="660" cy="470" r="85" fill="#2a6638"/><circle cx="760" cy="485" r="80" fill="#245a33"/><circle cx="850" cy="520" r="70" fill="#1f4a2c"/><circle cx="520" cy="560" r="70" fill="#2a6638"/><circle cx="640" cy="545" r="80" fill="#2f7340"/><circle cx="780" cy="555" r="72" fill="#2a6638"/></g>
+    <ellipse id="hd-leaf0" cx="660" cy="470" rx="9" ry="5" fill="#3d8a4f" opacity="0"/><ellipse id="hd-leaf1" cx="660" cy="470" rx="9" ry="5" fill="#3d8a4f" opacity="0"/><ellipse id="hd-leaf2" cx="660" cy="470" rx="9" ry="5" fill="#3d8a4f" opacity="0"/><ellipse id="hd-leaf3" cx="660" cy="470" rx="9" ry="5" fill="#3d8a4f" opacity="0"/><ellipse id="hd-leaf4" cx="660" cy="470" rx="9" ry="5" fill="#3d8a4f" opacity="0"/><ellipse id="hd-leaf5" cx="660" cy="470" rx="9" ry="5" fill="#3d8a4f" opacity="0"/><ellipse id="hd-leaf6" cx="660" cy="470" rx="9" ry="5" fill="#3d8a4f" opacity="0"/><ellipse id="hd-leaf7" cx="660" cy="470" rx="9" ry="5" fill="#3d8a4f" opacity="0"/><ellipse id="hd-leaf8" cx="660" cy="470" rx="9" ry="5" fill="#3d8a4f" opacity="0"/><ellipse id="hd-leaf9" cx="660" cy="470" rx="9" ry="5" fill="#3d8a4f" opacity="0"/>
+<g transform="translate(0,0) scale(0.9)"><g id="hd-you" filter="url(#hedge-rim)"><g id="hd-you-armB" style="transform-box:view-box" data-sx="-28"><g transform="translate(-28,-134)"><g id="hd-you-armB-r" data-rot="160"><line x1="0" y1="0" x2="0" y2="58" stroke="#f08a24" stroke-width="13" stroke-linecap="round"/><circle cx="0" cy="62" r="7" fill="#0b0b12"/></g></g></g><g id="hd-you-legs"><line x1="-11" y1="0" x2="-9" y2="-60" stroke="#0b0b12" stroke-width="8" stroke-linecap="round"/><line x1="11" y1="0" x2="9" y2="-60" stroke="#0b0b12" stroke-width="8" stroke-linecap="round"/></g><path d="M-36,-58 Q-40,-120 -28,-146 Q0,-158 28,-146 Q40,-120 36,-58 Z" fill="#f08a24"/><path d="M-18,-82 L18,-82 L14,-66 L-14,-66 Z" fill="#c0661a" opacity="0.6"/><ellipse cx="0" cy="-176" rx="45" ry="43" fill="#c0661a"/><circle cx="3" cy="-174" r="35" fill="#0b0b12"/><g id="hd-you-eyes"><ellipse cx="-6" cy="-180" rx="6.5" ry="9" fill="#fff"/><ellipse cx="18" cy="-180" rx="6.5" ry="9" fill="#fff"/></g><path id="hd-you-mouth" d="M-3,-160 Q6,-158 15,-160" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.8"/><g id="hd-you-armF" style="transform-box:view-box" data-sx="28"><g transform="translate(28,-134)"><g id="hd-you-armF-r" data-rot="-160"><line x1="0" y1="0" x2="0" y2="58" stroke="#f08a24" stroke-width="13" stroke-linecap="round"/><circle cx="0" cy="62" r="7" fill="#0b0b12"/></g></g></g></g></g><rect id="hd-fade" width="1280" height="720" fill="#000" opacity="0"/>
+      </g>
+      <rect width="1280" height="720" fill="url(#hedge-vig)" pointer-events="none"/>
+    </svg>
+  </div>
+  <script>
+    (function () {
+    const tl = gsap.timeline({ paused: true });
+    const S = "#hedge";
+    // set every arm's starting rotation from its data-rot
+    document.querySelectorAll('[id^="hedge"][data-rot]').forEach(function (el) {
+      tl.set(el, { rotation: parseFloat(el.dataset.rot), transformOrigin: "50% 0%" }, 0);
+    });
+    tl.set("#hedge-cam", { attr: { transform: "translate(0.0 -20.0) scale(1.0)" } }, 0);
+    tl.fromTo("#hd-you", { x: 40, y: -200, rotation: 120, svgOrigin: "0 -100" }, { x: 640, y: 520, rotation: 200, svgOrigin: "0 -100", duration: 0.45, ease: "power2.in" }, 0.1);
+    tl.set("#hd-you", { opacity: 0 }, 0.55);
+    tl.set("#hd-legs", { opacity: 1 }, 0.55);
+    tl.fromTo("#hd-bush", { scaleY: 0.82, scaleX: 1.08, svgOrigin: "660 600" }, { scaleY: 1, scaleX: 1, svgOrigin: "660 600", duration: 0.6, ease: "elastic.out(1,0.35)" }, 0.55);
+    tl.set("#hd-leaf0", { opacity: 1 }, 0.55);
+    tl.to("#hd-leaf0", { x: -92, y: -204, rotation: -251, svgOrigin: "660 470", duration: 0.5, ease: "power2.out" }, 0.55);
+    tl.to("#hd-leaf0", { y: 96, opacity: 0, duration: 0.9, ease: "power1.in" }, 1.05);
+    tl.set("#hd-leaf1", { opacity: 1 }, 0.55);
+    tl.to("#hd-leaf1", { x: -222, y: -139, rotation: 74, svgOrigin: "660 470", duration: 0.5, ease: "power2.out" }, 0.55);
+    tl.to("#hd-leaf1", { y: 161, opacity: 0, duration: 0.9, ease: "power1.in" }, 1.05);
+    tl.set("#hd-leaf2", { opacity: 1 }, 0.55);
+    tl.to("#hd-leaf2", { x: 43, y: -75, rotation: -81, svgOrigin: "660 470", duration: 0.5, ease: "power2.out" }, 0.55);
+    tl.to("#hd-leaf2", { y: 225, opacity: 0, duration: 0.9, ease: "power1.in" }, 1.05);
+    tl.set("#hd-leaf3", { opacity: 1 }, 0.55);
+    tl.to("#hd-leaf3", { x: -241, y: -156, rotation: -229, svgOrigin: "660 470", duration: 0.5, ease: "power2.out" }, 0.55);
+    tl.to("#hd-leaf3", { y: 144, opacity: 0, duration: 0.9, ease: "power1.in" }, 1.05);
+    tl.set("#hd-leaf4", { opacity: 1 }, 0.55);
+    tl.to("#hd-leaf4", { x: -135, y: -136, rotation: -240, svgOrigin: "660 470", duration: 0.5, ease: "power2.out" }, 0.55);
+    tl.to("#hd-leaf4", { y: 164, opacity: 0, duration: 0.9, ease: "power1.in" }, 1.05);
+    tl.set("#hd-leaf5", { opacity: 1 }, 0.55);
+    tl.to("#hd-leaf5", { x: 170, y: -209, rotation: -72, svgOrigin: "660 470", duration: 0.5, ease: "power2.out" }, 0.55);
+    tl.to("#hd-leaf5", { y: 91, opacity: 0, duration: 0.9, ease: "power1.in" }, 1.05);
+    tl.set("#hd-leaf6", { opacity: 1 }, 0.55);
+    tl.to("#hd-leaf6", { x: 68, y: -131, rotation: -237, svgOrigin: "660 470", duration: 0.5, ease: "power2.out" }, 0.55);
+    tl.to("#hd-leaf6", { y: 169, opacity: 0, duration: 0.9, ease: "power1.in" }, 1.05);
+    tl.set("#hd-leaf7", { opacity: 1 }, 0.55);
+    tl.to("#hd-leaf7", { x: 40, y: -163, rotation: -74, svgOrigin: "660 470", duration: 0.5, ease: "power2.out" }, 0.55);
+    tl.to("#hd-leaf7", { y: 137, opacity: 0, duration: 0.9, ease: "power1.in" }, 1.05);
+    tl.set("#hd-leaf8", { opacity: 1 }, 0.55);
+    tl.to("#hd-leaf8", { x: -236, y: -84, rotation: -4, svgOrigin: "660 470", duration: 0.5, ease: "power2.out" }, 0.55);
+    tl.to("#hd-leaf8", { y: 216, opacity: 0, duration: 0.9, ease: "power1.in" }, 1.05);
+    tl.set("#hd-leaf9", { opacity: 1 }, 0.55);
+    tl.to("#hd-leaf9", { x: -42, y: -138, rotation: 284, svgOrigin: "660 470", duration: 0.5, ease: "power2.out" }, 0.55);
+    tl.to("#hd-leaf9", { y: 162, opacity: 0, duration: 0.9, ease: "power1.in" }, 1.05);
+    tl.set("#hedge-cam", { attr: { transform: "translate(-19.2 -36.6) scale(1.03)" } }, 0.55);
+    tl.set("#hedge-cam", { attr: { transform: "translate(0.0 -20.0) scale(1.0)" } }, 0.62);
+    tl.to("#hd-legs", { rotation: 4, svgOrigin: "655 445", duration: 0.18, yoyo: true, repeat: 5, ease: "sine.inOut" }, 1.3);
+    tl.to("#hedge-cam", { attr: { transform: "translate(-172.5 -165.0) scale(1.25)" }, duration: 1.2, ease: "sine.inOut" }, 1.3);
+    tl.to("#hd-fade", { opacity: 1, duration: 0.35, ease: "power1.in" }, 2.5);
+
+    window.__timelines["hedge"] = tl;
+    })();
+  </script>
+</template>

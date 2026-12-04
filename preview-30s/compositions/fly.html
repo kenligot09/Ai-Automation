@@ -1,0 +1,80 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #1a1230; overflow: hidden; }
+    #fly-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  </style>
+  <div id="root" data-composition-id="fly" data-width="1280" data-height="720">
+    <svg id="fly-svg" viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg">
+      
+<defs>
+  <filter id="fly-rim" x="-30%" y="-30%" width="160%" height="160%">
+    <feDropShadow dx="0" dy="0" stdDeviation="3" flood-color="#ffd9a8" flood-opacity="0.55"/>
+  </filter>
+  <filter id="fly-glow" x="-100%" y="-100%" width="300%" height="300%">
+    <feGaussianBlur stdDeviation="10"/>
+  </filter>
+  <radialGradient id="fly-lamp" cx="50%" cy="0%" r="100%">
+    <stop offset="0" stop-color="#ffcf8a" stop-opacity="0.55"/>
+    <stop offset="1" stop-color="#ffcf8a" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="fly-vig" cx="50%" cy="50%" r="75%">
+    <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+    <stop offset="1" stop-color="#000" stop-opacity="0.75"/>
+  </radialGradient>
+</defs>
+      <g id="fly-cam" transform="translate(0 0) scale(1)">
+
+    <defs><linearGradient id="fly-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a1230"/><stop offset="0.6" stop-color="#5a2f52"/><stop offset="1" stop-color="#c46a4a"/>
+    </linearGradient></defs>
+    <rect width="1280" height="720" fill="url(#fly-sky)"/>
+    <circle cx="1100" cy="110" r="38" fill="#f6e6c8" opacity="0.9"/>
+    <circle cx="90" cy="60" r="1.6" fill="#fff" opacity="0.7"/><circle cx="300" cy="40" r="1.6" fill="#fff" opacity="0.7"/><circle cx="520" cy="90" r="1.6" fill="#fff" opacity="0.7"/><circle cx="700" cy="30" r="1.6" fill="#fff" opacity="0.7"/><circle cx="880" cy="70" r="1.6" fill="#fff" opacity="0.7"/><circle cx="1230" cy="50" r="1.6" fill="#fff" opacity="0.7"/><circle cx="400" cy="150" r="1.6" fill="#fff" opacity="0.7"/><circle cx="980" cy="160" r="1.6" fill="#fff" opacity="0.7"/><circle cx="160" cy="170" r="1.6" fill="#fff" opacity="0.7"/>
+    <rect x="0" y="270" width="70" height="160" fill="#2a1f3a"/><rect x="80" y="210" width="50" height="220" fill="#2a1f3a"/><rect x="150" y="300" width="90" height="130" fill="#2a1f3a"/><rect x="420" y="180" width="60" height="250" fill="#2a1f3a"/><rect x="500" y="250" width="80" height="180" fill="#2a1f3a"/><rect x="600" y="220" width="50" height="210" fill="#2a1f3a"/><rect x="820" y="260" width="70" height="170" fill="#2a1f3a"/><rect x="1000" y="190" width="60" height="240" fill="#2a1f3a"/><rect x="1190" y="280" width="90" height="150" fill="#2a1f3a"/>
+    <rect x="40" y="360" width="160" height="200" fill="#1b1424"/><polygon points="30,360 120.0,300 210,360" fill="#160f1e"/><rect x="65" y="400" width="26" height="32" fill="#f7c66b" opacity="0.25"/><rect x="155" y="400" width="26" height="32" fill="#f7c66b" opacity="0.85"/><rect x="230" y="390" width="140" height="170" fill="#1b1424"/><polygon points="220,390 300.0,330 380,390" fill="#160f1e"/><rect x="255" y="430" width="26" height="32" fill="#f7c66b" opacity="0.85"/><rect x="325" y="430" width="26" height="32" fill="#f7c66b" opacity="0.25"/><rect x="690" y="340" width="180" height="220" fill="#1b1424"/><polygon points="680,340 780.0,280 880,340" fill="#160f1e"/><rect x="715" y="380" width="26" height="32" fill="#f7c66b" opacity="0.25"/><rect x="825" y="380" width="26" height="32" fill="#f7c66b" opacity="0.85"/><rect x="900" y="370" width="150" height="190" fill="#1b1424"/><polygon points="890,370 975.0,310 1060,370" fill="#160f1e"/><rect x="925" y="410" width="26" height="32" fill="#f7c66b" opacity="0.85"/><rect x="1005" y="410" width="26" height="32" fill="#f7c66b" opacity="0.25"/><rect x="1080" y="350" width="200" height="210" fill="#1b1424"/><polygon points="1070,350 1180.0,290 1290,350" fill="#160f1e"/><rect x="1105" y="390" width="26" height="32" fill="#f7c66b" opacity="0.25"/><rect x="1235" y="390" width="26" height="32" fill="#f7c66b" opacity="0.85"/>
+    <rect y="560" width="1280" height="160" fill="#120d18"/>
+    <rect y="600" width="1280" height="14" fill="#2a2233"/>
+
+    <g id="fly-par">
+    <polygon points="470,720 810,720 658,80 622,80" fill="url(#fly-lamp)"/>
+    <line x1="640" y1="612" x2="640" y2="70" stroke="#0b0910" stroke-width="10"/>
+    <path d="M640,70 Q630,40 595,40" stroke="#0b0910" stroke-width="8" fill="none"/>
+    <circle cx="595" cy="52" r="14" fill="#ffe3a6"/>
+    <circle cx="595" cy="52" r="46" fill="#ffd27a" opacity="0.5" filter="url(#fly-glow)"/>
+</g>
+    <g transform="translate(640,40)"><g id="fly-swing">
+      <line id="fly-line" x1="0" y1="0" x2="0" y2="195" stroke="#eef3ff" stroke-width="3"/>
+      <g transform="translate(0,360) scale(0.85)"><g id="fly-you" filter="url(#fly-rim)"><g id="fly-you-armB" style="transform-box:view-box" data-sx="-28"><g transform="translate(-28,-134)"><g id="fly-you-armB-r" data-rot="175"><line x1="0" y1="0" x2="0" y2="58" stroke="#f08a24" stroke-width="13" stroke-linecap="round"/><circle cx="0" cy="62" r="7" fill="#0b0b12"/></g></g></g><g id="fly-you-legs"><line x1="-11" y1="0" x2="-9" y2="-60" stroke="#0b0b12" stroke-width="8" stroke-linecap="round"/><line x1="11" y1="0" x2="9" y2="-60" stroke="#0b0b12" stroke-width="8" stroke-linecap="round"/></g><path d="M-36,-58 Q-40,-120 -28,-146 Q0,-158 28,-146 Q40,-120 36,-58 Z" fill="#f08a24"/><path d="M-18,-82 L18,-82 L14,-66 L-14,-66 Z" fill="#c0661a" opacity="0.6"/><ellipse cx="0" cy="-176" rx="45" ry="43" fill="#c0661a"/><circle cx="3" cy="-174" r="35" fill="#0b0b12"/><g id="fly-you-eyes"><ellipse cx="-6" cy="-180" rx="6.5" ry="9" fill="#fff"/><ellipse cx="18" cy="-180" rx="6.5" ry="9" fill="#fff"/></g><path id="fly-you-mouth" d="M-3,-160 Q6,-152 15,-160" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity="1"/><g id="fly-you-armF" style="transform-box:view-box" data-sx="28"><g transform="translate(28,-134)"><g id="fly-you-armF-r" data-rot="180"><line x1="0" y1="0" x2="0" y2="58" stroke="#f08a24" stroke-width="13" stroke-linecap="round"/><circle cx="0" cy="62" r="7" fill="#0b0b12"/></g></g></g></g></g>
+    </g></g>
+    <g id="fly-speed" opacity="0">
+      <line x1="120" y1="300" x2="210" y2="300" stroke="#fff" stroke-width="2" opacity="0.5"/><line x1="260" y1="420" x2="350" y2="420" stroke="#fff" stroke-width="2" opacity="0.5"/><line x1="160" y1="520" x2="250" y2="520" stroke="#fff" stroke-width="2" opacity="0.5"/><line x1="980" y1="260" x2="1070" y2="260" stroke="#fff" stroke-width="2" opacity="0.5"/><line x1="1080" y1="380" x2="1170" y2="380" stroke="#fff" stroke-width="2" opacity="0.5"/><line x1="1000" y1="480" x2="1090" y2="480" stroke="#fff" stroke-width="2" opacity="0.5"/>
+    </g>
+
+      </g>
+      <rect width="1280" height="720" fill="url(#fly-vig)" pointer-events="none"/>
+    </svg>
+  </div>
+  <script>
+    (function () {
+    const tl = gsap.timeline({ paused: true });
+    const S = "#fly";
+    // set every arm's starting rotation from its data-rot
+    document.querySelectorAll('[id^="fly"][data-rot]').forEach(function (el) {
+      tl.set(el, { rotation: parseFloat(el.dataset.rot), transformOrigin: "50% 0%" }, 0);
+    });
+    tl.set("#fly-cam", { attr: { transform: "translate(0.0 0.0) scale(1.0)" } }, 0);
+    tl.fromTo("#fly-swing", { rotation: -62, svgOrigin: "0 0" }, { rotation: 48, svgOrigin: "0 0", duration: 2.35, ease: "sine.inOut" }, 0);
+    tl.fromTo("#fly-par", { x: 220 }, { x: -60, duration: 2.6, ease: "none" }, 0);
+    tl.fromTo("#fly-speed", { opacity: 0, x: 60 }, { opacity: 1, x: -60, duration: 0.6, ease: "power1.out" }, 0.6);
+    tl.to("#fly-speed", { opacity: 0, duration: 0.5 }, 1.6);
+    tl.to("#fly-you-legs", { rotation: 25, svgOrigin: "0 -60", duration: 0.5, yoyo: true, repeat: 3, ease: "sine.inOut" }, 0.2);
+    tl.to("#fly-cam", { attr: { transform: "translate(-305.0 -153.0) scale(1.35)" }, duration: 1.0, ease: "sine.inOut" }, 1.2);
+    tl.set("#fly-line", { opacity: 0 }, 2.35);
+    tl.to("#fly-you-mouth", { attr: { d: "M-3,-156 Q6,-168 15,-156" }, duration: 0.1 }, 2.35);
+    tl.to("#fly-you-eyes", { scale: 1.3, svgOrigin: "6 -180", duration: 0.1 }, 2.35);
+    tl.to("#fly-you", { x: 420, y: 520, rotation: 70, svgOrigin: "0 -120", duration: 0.5, ease: "power2.in" }, 2.4);
+
+    window.__timelines["fly"] = tl;
+    })();
+  </script>
+</template>
